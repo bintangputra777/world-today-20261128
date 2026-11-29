@@ -1,8 +1,8 @@
 # world-today-20261128
 
-[![make.fun bounty](https://make.fun/badge/news-image-20261128.svg?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
-[![make.fun rank](https://make.fun/badge/news-image-20261128/rank.svg?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
-[![make.fun reward](https://make.fun/badge/news-image-20261128/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/bintangputra777/world-today-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/bintangputra777/world-today-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 
 A one-page newspaper front page summing up the world news of Saturday, 28 November 2026. A school blast in Kunar killed 10 children and wounded about 110; Myanmar airstrikes killed dozens of civilians, including around 20 at a wedding venue; Saudi defences intercepted a Houthi cruise missile aimed at Riyadh; Russia claimed a record 1,246 Ukrainian drones shot down overnight while Kyiv proposed a Black Sea ceasefire; and Spain headed into a snap election with the People's Party leading in final polls. The image is rendered with Python/PIL (`scripts/render.py`) and shipped as a 1024×1024 PNG.
 
